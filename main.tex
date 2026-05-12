@@ -1,0 +1,275 @@
+\documentclass[10pt,compress]{beamer}
+%\documentclass[fleqn,xcolor=dvipsnames]{beamer}
+%\usetheme{Madrid}
+%\usetheme{Boadilla}
+%\usetheme{default}
+%\usetheme{Warsaw}
+%\usetheme{CambridgeUS}
+%\usetheme{Sybila}
+\usetheme[hideothersubsections]{Berkeley}
+\usepackage{verbatim}
+%\usetheme[hideothersubsections]{PaloAlto}
+%%\usetheme[hideothersubsections]{Goettingen}
+%\usetheme{CambridgeUS}
+%\usetheme{Bergen} % This template has nagivation on the left
+%\usetheme{Frankfurt} % Similar to the default with an extra region at the top.
+
+% Uncomment the following line if you want page numbers and using Warsaw theme%
+%\setbeamertemplate{footline}[page number]
+
+\definecolor{aggiemaroon}{RGB}{80,0,0} % Official RGB code for aggie maroon
+\usecolortheme[named=aggiemaroon]{structure}
+\useoutertheme{shadow}
+\useinnertheme{rounded}
+\setbeamertemplate{navigation symbols}{}
+\setbeamerfont{structure}{family=\rmfamily,series=\bfseries}
+\usefonttheme[stillsansseriftext]{serif}
+
+\usepackage{amsmath}
+\usepackage{caption}
+\usepackage{graphicx,comment}
+\usepackage[english]{babel}
+\usepackage{graphicx}
+\usepackage{rotating}
+\usepackage{multicol}
+\usepackage{hyperref}
+\usepackage{enumerate}
+\usepackage{tikz}
+\usepackage{graphicx}
+\usepackage{bm}
+
+\usebackgroundtemplate{
+\tikz\node[opacity=0.025, rotate = 0] {\includegraphics[height=\paperheight,width=\paperwidth]{TAM-Logo.png}};}
+%{\includegraphics[height=1in,width=1in]{TAM-Logo.png}};}
+
+
+\title[Texas A\&M University]{Research and Interests}
+
+\author[Thomas]{Nathaniel Thomas}
+
+\date[5/11/2026]{May 11\textsuperscript{th}, 2026}
+
+\institute[Texas A\&M U.] % (optional, but mostly needed)
+{\emph{Nuclear Engineering PhD Candidate}, Texas A\&M University, College Station, TX \\
+ \includegraphics[scale=0.60]{TAM-Logo1.png} \\ [0.0 cm]
+ }
+
+\AtBeginSection[]
+{
+  \begin{frame}<beamer>
+    \frametitle{Section \thesection}
+    \tableofcontents[currentsection,currentsubsection]
+  \end{frame}
+}
+
+\begin{document}
+
+\begin{frame}
+\titlepage
+\end{frame}
+
+\begin{frame}
+\frametitle{Overview} 
+\tableofcontents
+\end{frame}
+
+\begin{frame}
+\frametitle{Myself}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.4\textwidth]{./assets/me.png}
+    \end{figure}
+\begin{enumerate}
+    \item I am a second-year PhD student, graduated from A\&M with Bachelor's in
+        chemical engieering in 2024.
+    \item I study molten salt chemistry, purification, and corrosion.
+    \item I am also strongly computational, as well as hands on. There are few 
+        challenges that I am not interested in.
+    \item I also enjoy swimming, weightlifting, playing piano, and electronics 
+        projects (I built my own eBike!)
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\section{Coding work}
+
+\subsection{Ion transport}
+
+\begin{frame}
+\frametitle{AMCSET}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.4\textwidth]{./assets/amcset.png}
+    \end{figure}
+\begin{enumerate}
+    \item An ion and electron transport code based on SRIM and Dr. Shao's own 
+        electron transport code written in C++. 
+    \item The code has been translated to C++ from QuickBASIC for a 1000x 
+        speedup. SRIM calculations done over many hours can now be done in 
+        minutes or seconds.
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\begin{frame}
+\frametitle{BTE Code}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.4\textwidth]{./assets/bte.png}
+    \end{figure}
+\begin{enumerate}
+    \item An in-progress project aiming to understand and optimize Dr. Shao's 
+        BTE code. 
+    \item I am still working to understand this code, but I am considering
+        translating the original QuickBASIC code to C or another high
+        performance language.
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\subsection{Scripts}
+
+\begin{frame}
+\frametitle{Image processing}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\textwidth]{./assets/github.png}
+    \end{figure}
+\begin{enumerate}
+    \item I write small scripts in python for the group that do image/video
+        analysis. They can be found on the group GitHub: 
+        \href{https://github.com/Shao-RMSGAL/boltzmann_transport}{https://github.com/Shao-RMSGAL/boltzmann\_transport}
+    \item I have written programs to process IR, SEM, TEM, and EDS data to extract
+        data on thermal diffusivity, voids, dislocations, and elemental concentration profiles 
+        as a function of depth.
+    \item There are 20 repositories in our group GitHub, ranging form small 
+        pet projects to major computational endeavords (including AMCSET)
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\subsection{Instructional material}
+
+\begin{frame}
+\frametitle{Rate theory}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.35\textwidth]{./assets/nucleation.png}
+    \end{figure}
+\begin{enumerate}
+    \item In an effort to understand theoretical material better, I often
+        write small visualization scripts that explain difficult concepts 
+        in a way that is easy to understand.
+    \item One of my latest endeavors involves understanding rate nucleation 
+        theory. This theory is underapprecicated but nonetheless has a rich
+        history.
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\begin{frame}
+\frametitle{\LaTeX}
+\begin{flushleft}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.7\textwidth]{./assets/latex}
+    \end{figure}
+\begin{enumerate}
+    \item I enjoy high quality document preparation, and as a result I
+        use \LaTeX\ whenever I possibly can. You may notice this presentation
+        is not a PowerPoint presentation, but instead a \LaTeX\ one.
+    \item \LaTeX\ is a flexible and free alternative to software like Microsoft 
+        Word and PowerPoint. It is more powerful in many ways, and while more 
+        difficult to use, faster when you get the hang of it. I am very 
+        passionate about it.
+\end{enumerate}
+\end{flushleft} 
+\end{frame}
+
+\section{Salt purification}
+
+\subsection{FLiNaK purification}
+
+\begin{frame}{Starting out}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.7\textwidth]{./assets/purifier_start.png}
+    \end{figure}
+\begin{enumerate}
+    \item I joined  the group as an undergraduate in chemical engineering back in
+        the Fall of 2022 to work on the FLiNaK purifier. 
+    \item I worked under Kyle Williams to help build and test the purifier. It 
+        has run into many troubles on the way to becoming fully functional.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Troubles}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.5\textwidth,angle=270]{./assets/chamber_failure.png}
+    \end{figure}
+\begin{enumerate}
+    \item The purifier ran into many issues. Salt clogs, equipment issues, 
+        contamination, and complete failures all plagued the purifier for 
+        nearly five years.
+    \item The purifier did not run completely or successfully since it was 
+        constructed.
+\end{enumerate}
+\end{frame}
+
+\begin{frame}{Success}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.7\textwidth]{./assets/monitoring.png}
+    \end{figure}
+\begin{enumerate}
+    \item After a catastrophic failure in July of 2025, the purifier was 
+        completely rebuilt and set up to run again.
+    \item As of yesterday (5/11/2026), a purification and transfer were both
+        run successfully. 
+    \item Salt is pending characterization, but there are high hopes that 
+        there was a successful result.
+\end{enumerate}
+\end{frame}
+
+\section{Accelerators}
+
+\begin{frame}{Moving the accelerators}
+    \begin{figure}
+        \centering
+        \includegraphics[width=0.3\textwidth]{./assets/tank.png}
+    \end{figure}
+\begin{enumerate}
+\item One "distraction" from my purification work was to work on breaking down, 
+    moving, reassembling, troubleshooting, and fixing the accelerators 
+    originally located at the USB. 
+\item I learned a great deal about accelerators, high vacuum systems, electronics, 
+    and plenty of hardware and dirty work. Mark Hollender is the craftiest guy
+    I have ever met, and he taught me more about working with my hands than
+    I ever knew before.
+\end{enumerate}
+\end{frame}
+
+
+\begin{frame}{Questions?}
+\begin{enumerate}
+\item I hope that we will work well together. My focus is on salt purification
+    and corrosion. But I am happy to do just about anything!
+\end{enumerate}
+\end{frame}
+
+%------------------------------------------------
+
+\begin{frame}{}
+  \centering \Huge
+  \emph{Thank You!}
+\end{frame}
+
+%----------------------------------------------------------------------------------------
+
+\end{document}
